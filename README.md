@@ -1,9 +1,5 @@
 # CIS Department Management System — Database & Semantic Data Modeling
 
-A relational database, XML/semi-structured data, and ontology-based semantic modeling project built around a fictional university CIS (Computer & Information Sciences) department, covering students, staff, courses, modules, and exam records.
-
-> Group coursework (MSc, University of Strathclyde). Published with the consent of all group members. Note: all student and staff records in this repository are fictional data created for the assignment — no real individuals' data is included.
-
 ## Overview
 
 This project models a university department's data across three different paradigms:
